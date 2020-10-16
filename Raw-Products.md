@@ -158,7 +158,7 @@ Crafts
 ***
 
 ![37](https://user-images.githubusercontent.com/59547044/96301642-26af5000-1000-11eb-9d3d-5771eccd1fff.png)
-
+The cheese can be cut into pieces to make a slice of cheese (to get a slice of cheese click on the cheese block)
 Crafts
 
 ![37](https://user-images.githubusercontent.com/59547044/96301383-c91b0380-0fff-11eb-80ae-023b14df8c4e.PNG)
