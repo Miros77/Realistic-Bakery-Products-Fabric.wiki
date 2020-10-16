@@ -55,9 +55,9 @@ Raw chocolate cake is needed to create chocolate cake
 
 Crafts
 
-![](https://user-images.githubusercontent.com/59547044/96262909-103ad180-0fcb-11eb-8583-65e0616b0159.png)
+![](https://user-images.githubusercontent.com/59547044/96262912-10d36800-0fcb-11eb-9e18-63fc62909f75.png)
 
-![](https://user-images.githubusercontent.com/59547044/96263398-9eaf5300-0fcb-11eb-8a2a-f9896288f7ab.PNG)
+![](https://user-images.githubusercontent.com/59547044/96263403-9f47e980-0fcb-11eb-86e6-a193e3de9fad.PNG)
 
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864084-9ce85400-0d6d-11eb-859c-61b9f83a303a.png)
