@@ -2,10 +2,14 @@
 Dough  The dough is needed to create: pies, cakes, donuts,cookies. You can make a bun
 Crafts
 
+![](https://user-images.githubusercontent.com/59547044/96255494-acf77200-0fbf-11eb-88e5-327b12a940f0.png)
+
+![](https://user-images.githubusercontent.com/59547044/96263373-99520880-0fcb-11eb-8bdb-693ba0e8ee3d.png)
 ***
 
-
 ![](https://user-images.githubusercontent.com/59547044/95864103-a40f6200-0d6d-11eb-8bc7-9a863b392d50.png)
+Raw cookies are needed to make cookies. Raw cookies can be eaten, but you can get a negative effect of hunger.
+
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864106-a4a7f880-0d6d-11eb-92ce-1fd0be54347a.png)
 ***
