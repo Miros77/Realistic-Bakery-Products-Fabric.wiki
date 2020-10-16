@@ -40,7 +40,7 @@ Crafts
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864079-9c4fbd80-0d6d-11eb-911c-ab1f4e570ce5.png)
 
-Raw cake is needed to create cake (vanilla)
+Raw cake is needed to create cake (vanilla). A raw cake can be placed. Raw cake can be eaten, but you can get a negative effect of hunger.![hunger](https://user-images.githubusercontent.com/59547044/96297146-16e03d80-0ff9-11eb-87ad-e0132509784e.png)
 
 Crafts
 
