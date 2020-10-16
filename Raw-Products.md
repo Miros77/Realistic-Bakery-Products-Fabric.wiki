@@ -1,3 +1,6 @@
+***
+                                            DOUTGH
+***
 ![](https://user-images.githubusercontent.com/59547044/95863961-74f8f080-0d6d-11eb-93e4-e8663cf9d2cb.png)
 The dough is needed to create: pies, cakes, donuts,cookies. Can be eaten but you can get a negative effect of hunger![hunger](https://user-images.githubusercontent.com/59547044/96297146-16e03d80-0ff9-11eb-87ad-e0132509784e.png) and nausea![nausea](https://user-images.githubusercontent.com/59547044/96297307-5444cb00-0ff9-11eb-8b21-b7ff1cc5ac42.png). You can make a bun.
 
@@ -16,6 +19,8 @@ Crafts
 
 ![](https://user-images.githubusercontent.com/59547044/96262865-074a0000-0fcb-11eb-8f4e-1b4547b277c9.PNG)
 
+***
+                                            COOKIE
 ***
 
 ![](https://user-images.githubusercontent.com/59547044/95864103-a40f6200-0d6d-11eb-8bc7-9a863b392d50.png)
