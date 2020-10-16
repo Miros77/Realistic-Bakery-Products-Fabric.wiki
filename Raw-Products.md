@@ -12,7 +12,7 @@ Crafts
 ***
 
 ![](https://user-images.githubusercontent.com/59547044/95863964-762a1d80-0d6d-11eb-9690-f461c9854f64.png)
-Сhocolate Dough is needed to make chocolate chip cookies
+Сhocolate Dough is needed to make chocolate chip cookies. Can be eaten but you can get a negative effect of hunger![hunger](https://user-images.githubusercontent.com/59547044/96297146-16e03d80-0ff9-11eb-87ad-e0132509784e.png) and nausea![nausea](https://user-images.githubusercontent.com/59547044/96297307-5444cb00-0ff9-11eb-8b21-b7ff1cc5ac42.png).
 
 Crafts
 
