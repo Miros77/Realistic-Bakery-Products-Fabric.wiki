@@ -76,13 +76,13 @@ Crafts
 
 ![](https://user-images.githubusercontent.com/59547044/95864077-9bb72700-0d6d-11eb-91ce-8daaee720cd1.png)
 
-Raw chocolate cake is needed to create chocolate cake
+Raw strawberry cake is needed to create strawberry cake. A raw cake can be placed. Raw strawberry cake can be eaten, but you can get a negative effect of hunger.![hunger](https://user-images.githubusercontent.com/59547044/96297146-16e03d80-0ff9-11eb-87ad-e0132509784e.png)
 
 Crafts
 
-![](https://user-images.githubusercontent.com/59547044/96262909-103ad180-0fcb-11eb-8583-65e0616b0159.png)
+![](https://user-images.githubusercontent.com/59547044/96262922-116bfe80-0fcb-11eb-8fae-ad7facd91aed.PNG)
 
-![](https://user-images.githubusercontent.com/59547044/96263398-9eaf5300-0fcb-11eb-8a2a-f9896288f7ab.PNG)
+![](https://user-images.githubusercontent.com/59547044/96263352-948d5480-0fcb-11eb-89cd-cf5240ad72a3.PNG)
 
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864130-aa054300-0d6d-11eb-99e9-e32487f39893.png)
