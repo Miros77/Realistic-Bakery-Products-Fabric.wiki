@@ -94,8 +94,21 @@ Crafts
 ![](https://user-images.githubusercontent.com/59547044/95864133-aa9dd980-0d6d-11eb-8b96-8f1ff1cd4c38.png)
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864171-b2f61480-0d6d-11eb-9898-80f0499cfd59.png)
+
+Crafts
+
+![](https://user-images.githubusercontent.com/59547044/96262854-05803c80-0fcb-11eb-8287-3a1febc1732f.PNG)
+
+![](https://user-images.githubusercontent.com/59547044/96262854-05803c80-0fcb-11eb-8287-3a1febc1732f.PNG)
+
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864160-b12c5100-0d6d-11eb-919c-3f58fb1b3795.png)
+
+Crafts
+
+![](https://user-images.githubusercontent.com/59547044/96262892-0d3fe100-0fcb-11eb-820a-34ad72e40267.png)
+
+![](https://user-images.githubusercontent.com/59547044/96263388-9bb46280-0fcb-11eb-864d-95e5ad51ae81.PNG)
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864168-b25d7e00-0d6d-11eb-8e32-2d87a63596fb.png)
 
