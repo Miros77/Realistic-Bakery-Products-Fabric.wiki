@@ -70,3 +70,17 @@ Berries pie ![](https://user-images.githubusercontent.com/59547044/95863986-7b87
 Craft
 
 ![](https://user-images.githubusercontent.com/59547044/96263388-9bb46280-0fcb-11eb-864d-95e5ad51ae81.PNG)
+
+
+# Pumpkin pie
+Raw Pumpkin pie ![](https://user-images.githubusercontent.com/59547044/95864171-b2f61480-0d6d-11eb-9898-80f0499cfd59.png)
+
+Craft
+
+![](https://user-images.githubusercontent.com/59547044/96262854-05803c80-0fcb-11eb-8287-3a1febc1732f.PNG)
+
+Pumpkin pie ![](https://user-images.githubusercontent.com/59547044/96267134-2008e480-0fd0-11eb-87d1-630b666e566e.png)
+
+Craft
+
+![](https://user-images.githubusercontent.com/59547044/96263384-9b1bcc00-0fcb-11eb-9253-d31a6dd57e73.PNG)
