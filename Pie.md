@@ -59,7 +59,7 @@ Craft
 
 
 # Berries pie
-Raw Berries pie ![](https://user-images.githubusercontent.com/59547044/95864160-b12c5100-0d6d-11eb-919c-3f58fb1b3795.png)
+Raw Berries pie ![](https://user-images.githubusercontent.com/59547044/96262892-0d3fe100-0fcb-11eb-820a-34ad72e40267.png)
 
 Craft
 
