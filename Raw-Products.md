@@ -11,7 +11,9 @@ Crafts
 Сhocolate Dough is needed to make chocolate chip cookies
 
 ![](https://user-images.githubusercontent.com/59547044/96262865-074a0000-0fcb-11eb-8f4e-1b4547b277c9.PNG)
+
 ![](https://user-images.githubusercontent.com/59547044/96262868-07e29680-0fcb-11eb-94b3-1b4c29afb87e.PNG)
+
 ![](https://user-images.githubusercontent.com/59547044/96263370-9820db80-0fcb-11eb-9a58-fbb4b46084c6.PNG)
 ***
 
