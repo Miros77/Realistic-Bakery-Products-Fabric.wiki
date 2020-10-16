@@ -7,6 +7,14 @@ Crafts
 ![](https://user-images.githubusercontent.com/59547044/96263373-99520880-0fcb-11eb-8bdb-693ba0e8ee3d.png)
 ***
 
+![](https://user-images.githubusercontent.com/59547044/95863961-74f8f080-0d6d-11eb-93e4-e8663cf9d2cb.png)
+Сhocolate Dough is needed to make chocolate chip cookies
+
+![](https://user-images.githubusercontent.com/59547044/96262865-074a0000-0fcb-11eb-8f4e-1b4547b277c9.PNG)
+![](https://user-images.githubusercontent.com/59547044/96262868-07e29680-0fcb-11eb-94b3-1b4c29afb87e.PNG)
+![](https://user-images.githubusercontent.com/59547044/96263370-9820db80-0fcb-11eb-9a58-fbb4b46084c6.PNG)
+***
+
 ![](https://user-images.githubusercontent.com/59547044/95864103-a40f6200-0d6d-11eb-8bc7-9a863b392d50.png)
 Raw cookies are needed to make cookies. Raw cookies can be eaten, but you can get a negative effect of hunger.
 
