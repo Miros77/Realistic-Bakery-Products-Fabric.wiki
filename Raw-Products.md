@@ -13,6 +13,7 @@ Crafts
 
 Crafts
 
+
 ![](https://user-images.githubusercontent.com/59547044/96262865-074a0000-0fcb-11eb-8f4e-1b4547b277c9.PNG)
 
 ***
@@ -28,6 +29,8 @@ Crafts
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864106-a4a7f880-0d6d-11eb-92ce-1fd0be54347a.png)
 
+Raw chocolate cookies are needed to make cookies. Raw chocolate cookies can be eaten, but you can get a negative effect of hunger.
+
 Crafts
 
 ![](https://user-images.githubusercontent.com/59547044/96262868-07e29680-0fcb-11eb-94b3-1b4c29afb87e.PNG)
@@ -36,6 +39,8 @@ Crafts
 
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864079-9c4fbd80-0d6d-11eb-911c-ab1f4e570ce5.png)
+
+Raw cake is needed to create cake (vanilla)
 
 Crafts
 
