@@ -38,6 +38,8 @@ Crafts
 ![](https://user-images.githubusercontent.com/59547044/96263370-9820db80-0fcb-11eb-9a58-fbb4b46084c6.PNG)
 
 ***
+                                            CAKE
+***
 ![](https://user-images.githubusercontent.com/59547044/95864079-9c4fbd80-0d6d-11eb-911c-ab1f4e570ce5.png)
 
 Raw cake is needed to create cake (vanilla). A raw cake can be placed. Raw cake can be eaten, but you can get a negative effect of hunger.![hunger](https://user-images.githubusercontent.com/59547044/96297146-16e03d80-0ff9-11eb-87ad-e0132509784e.png)
@@ -83,7 +85,8 @@ Crafts
 ![](https://user-images.githubusercontent.com/59547044/96262922-116bfe80-0fcb-11eb-8fae-ad7facd91aed.PNG)
 
 ![](https://user-images.githubusercontent.com/59547044/96263352-948d5480-0fcb-11eb-89cd-cf5240ad72a3.PNG)
-
+***
+                                            DONUTS
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864130-aa054300-0d6d-11eb-99e9-e32487f39893.png)
 ***
@@ -92,6 +95,8 @@ Crafts
 ![](https://user-images.githubusercontent.com/59547044/95864121-a96cac80-0d6d-11eb-896d-bafe1bed84d2.png)
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864133-aa9dd980-0d6d-11eb-8b96-8f1ff1cd4c38.png)
+***
+                                            PIE
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864171-b2f61480-0d6d-11eb-9898-80f0499cfd59.png)
 
