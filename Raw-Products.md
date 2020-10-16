@@ -51,7 +51,7 @@ Crafts
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864081-9ce85400-0d6d-11eb-995e-183d85546c75.png)
 
-Raw chocolate cake is needed to create chocolate cake
+Raw chocolate cake is needed to create chocolate cake. A raw cake can be placed. Raw chocolate cake can be eaten, but you can get a negative effect of hunger.![hunger](https://user-images.githubusercontent.com/59547044/96297146-16e03d80-0ff9-11eb-87ad-e0132509784e.png)
 
 Crafts
 
@@ -60,15 +60,17 @@ Crafts
 ![](https://user-images.githubusercontent.com/59547044/96263403-9f47e980-0fcb-11eb-86e6-a193e3de9fad.PNG)
 
 ***
-![](https://user-images.githubusercontent.com/59547044/95864084-9ce85400-0d6d-11eb-859c-61b9f83a303a.png)
+![](https://user-images.githubusercontent.com/59547044/96296641-43e02080-0ff8-11eb-8032-773485ae239c.png)
 
-Raw chocolate cake is needed to create chocolate cake
+Raw honey cake is needed to create honey cake. A raw cake can be placed. Raw honey cake can be eaten, but you can get a negative effect of hunger.![hunger](https://user-images.githubusercontent.com/59547044/96297146-16e03d80-0ff9-11eb-87ad-e0132509784e.png)
 
 Crafts
 
-![](https://user-images.githubusercontent.com/59547044/96262909-103ad180-0fcb-11eb-8583-65e0616b0159.png)
+![](https://user-images.githubusercontent.com/59547044/96262843-044f0f80-0fcb-11eb-944f-9d3d26a9aa87.PNG)
 
-![](https://user-images.githubusercontent.com/59547044/96263398-9eaf5300-0fcb-11eb-8a2a-f9896288f7ab.PNG)
+![](https://user-images.githubusercontent.com/59547044/96262844-044f0f80-0fcb-11eb-96a3-96841fc4c93f.PNG)
+
+![](https://user-images.githubusercontent.com/59547044/96263369-9820db80-0fcb-11eb-84aa-36b7dc2d551b.png)
 
 ***
 
