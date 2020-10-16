@@ -7,8 +7,8 @@ Craft Dough
 
 ![](https://user-images.githubusercontent.com/59547044/96255494-acf77200-0fbf-11eb-88e5-327b12a940f0.png)
 
-
 ***
+
 Chocolate dough
 
 ![](https://user-images.githubusercontent.com/59547044/95863964-762a1d80-0d6d-11eb-9690-f461c9854f64.png)
@@ -17,8 +17,6 @@ The dough is needed to create: chocolate cookies
 Craft Chocolate dough
 
 ![](https://user-images.githubusercontent.com/59547044/96255516-b5e84380-0fbf-11eb-9e59-aec7a615495f.PNG)
-***
-
 
 ***
 Honey shortcake
