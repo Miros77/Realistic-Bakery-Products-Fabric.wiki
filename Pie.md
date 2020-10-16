@@ -63,7 +63,7 @@ Raw Berries pie ![](https://user-images.githubusercontent.com/59547044/95864160-
 
 Craft
 
-![](https://user-images.githubusercontent.com/59547044/96262898-0e710e00-0fcb-11eb-9508-a8fcc614f3cb.PNG)
+![](https://user-images.githubusercontent.com/59547044/96262892-0d3fe100-0fcb-11eb-820a-34ad72e40267.png)
 
 Berries pie ![](https://user-images.githubusercontent.com/59547044/95863986-7b876800-0d6d-11eb-96f8-44e7f2cc4bec.png)
 
