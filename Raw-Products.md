@@ -51,6 +51,8 @@ Crafts
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864081-9ce85400-0d6d-11eb-995e-183d85546c75.png)
 
+Raw chocolate cake is needed to create chocolate cake
+
 Crafts
 
 ![](https://user-images.githubusercontent.com/59547044/96262909-103ad180-0fcb-11eb-8583-65e0616b0159.png)
@@ -59,6 +61,8 @@ Crafts
 
 ***
 ![](https://user-images.githubusercontent.com/59547044/95864084-9ce85400-0d6d-11eb-859c-61b9f83a303a.png)
+
+Raw chocolate cake is needed to create chocolate cake
 
 Crafts
 
@@ -69,6 +73,8 @@ Crafts
 ***
 
 ![](https://user-images.githubusercontent.com/59547044/95864077-9bb72700-0d6d-11eb-91ce-8daaee720cd1.png)
+
+Raw chocolate cake is needed to create chocolate cake
 
 Crafts
 
