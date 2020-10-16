@@ -43,4 +43,17 @@ Craft
 ![](https://user-images.githubusercontent.com/59547044/96263390-9ce58f80-0fcb-11eb-8fba-60ab54d49346.PNG)
 ***
 
+# Carrot pie
+Raw Carrot pie ![](https://user-images.githubusercontent.com/59547044/95864166-b25d7e00-0d6d-11eb-85b5-31af3773645b.png)
+
+Craft
+
+![](https://user-images.githubusercontent.com/59547044/96262898-0e710e00-0fcb-11eb-9508-a8fcc614f3cb.PNG)
+
+Carrot pie ![](https://user-images.githubusercontent.com/59547044/95863987-7c1ffe80-0d6d-11eb-9b64-d4e1c16483b8.png)
+
+Craft
+
+![](https://user-images.githubusercontent.com/59547044/96263397-9e16bc80-0fcb-11eb-80a0-d178d8a82246.png)
+***
 
