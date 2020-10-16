@@ -1,7 +1,7 @@
 ***
 Dough
 ![](https://user-images.githubusercontent.com/59547044/95863961-74f8f080-0d6d-11eb-93e4-e8663cf9d2cb.png)
-The dough is needed to create: pies, cakes, donuts,cookies
+The dough is needed to create: pies, cakes, donuts,cookies. You can make a bun
 
 Craft Dough
 
