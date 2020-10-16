@@ -153,6 +153,16 @@ Crafts
 ![](https://user-images.githubusercontent.com/59547044/96262871-087b2d00-0fcb-11eb-8f0f-6507a208520f.PNG)
 
 ![](https://user-images.githubusercontent.com/59547044/96263371-98b97200-0fcb-11eb-8feb-e7ec06c91446.PNG)
+***
+                                            PIZZA
+***
+
+![37](https://user-images.githubusercontent.com/59547044/96301642-26af5000-1000-11eb-9d3d-5771eccd1fff.png)
+
+Crafts
+
+![37](https://user-images.githubusercontent.com/59547044/96301383-c91b0380-0fff-11eb-80ae-023b14df8c4e.PNG)
+
 
 ***
 ![38](https://user-images.githubusercontent.com/59547044/96298719-9b33c000-0ffb-11eb-9af6-8889db2a4982.png)
