@@ -58,3 +58,11 @@ Cream(custard)
 ![](https://user-images.githubusercontent.com/59547044/95863858-5bf03f80-0d6d-11eb-99b1-434a0bee01d1.png)
 
 ![](https://user-images.githubusercontent.com/59547044/95863861-5c88d600-0d6d-11eb-9e14-139b0ebdb6bd.png)
+
+***
+SLICE
+***
+
+CHEESE_SLICE
+BREAD_SLICE
+
